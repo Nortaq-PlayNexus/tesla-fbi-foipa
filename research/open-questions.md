@@ -1,0 +1,38 @@
+# Open questions and recovery leads
+
+These are research leads, not claims that the missing material exists.
+
+1. **Alien Property chain after January 1943.** Locate the underlying Alien
+   Property Custodian cover letter, Trump report, exhibit file, and disposition
+   records referenced at Part 01 PDF pp. 177–180. Track file references
+   `65-12290`, `65-47953`, and `100-2237` without assuming that a repeated
+   citation means the same series.
+2. **Scope of the storage inventory.** Reconcile the January teletype's roughly
+   thirty barrels and bundles, the 1945 report's packing cases and trunks, and
+   the later references to rooms 5J and 5L. The differing counts may refer to
+   different dates or subsets.
+3. **Microfilm lead.** Determine whether any surviving Alien Property, Navy,
+   MIT, or estate record identifies the equipment, operator, reel, or recipient
+   inferred from King's 1950 recollection. Do not cite the recollection as a
+   completed microfilm inventory.
+4. **Later FBI answer chain.** Identify the source files behind the 1979
+   response, the 1980 29-page preprocessing memorandum, and the later Young
+   response. Clarify whether the possible February 1943 transfer to Sava
+   Kosanovic was confirmed, inferred, or merely reported by another office.
+5. **Microfilm and WPAFB leads.** Identify the source behind the 1951 Nichols
+   statement about Naval microfilms, the 1950 Kosanovich/Manhattan Storage
+   report, and the 1983 Wright-Patterson reports. Determine whether these
+   references describe one event or several.
+6. **Trump exhibits.** Confirm whether the retained-exhibit abstracts in Part
+   01 are complete, and whether the referenced technical report or attachments
+   are present elsewhere in the three-part release.
+7. **Bergstresser/Fitzgerald names and dates.** Check the rendered pages and
+   any original index against the OCR's variants. The notes preserve the
+   record's reported claims but do not treat them as corroborated biography.
+8. **Part 03 OCR gaps.** Render pages 43–44 directly when a page-specific
+   question depends on them. The repository intentionally has no invented
+   transcript for those pages.
+9. **Secondary-source gap.** The two apparent Internet Archive Tesla book
+   extracts are zero bytes in the acquisition. A future researcher may seek
+   independent copies, but none should be silently substituted into this
+   repository.
