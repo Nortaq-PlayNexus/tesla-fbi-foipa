@@ -1,0 +1,9 @@
+# Preserve source-record bytes. Markdown and Python remain ordinary text.
+*.pdf binary
+*.txt -text
+*.html -text
+*.log -text
+*.json -text
+*.tsv -text
+*.md text eol=lf
+*.py text eol=lf

@@ -1,0 +1,15 @@
+# Regenerable render and OCR work products stay outside the repository.
+renders/
+render/
+tmp/
+*.part
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.webp
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
