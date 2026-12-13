@@ -1,0 +1,33 @@
+{
+  "topic_row": 87,
+  "topic": "Tesla's earthquake machine claims",
+  "initial_triage": "yellow",
+  "evidence_lane": "A",
+  "status": "verified binary sources retained",
+  "interpretation": "One official USPTO patent PDF is retained as a documented patent record. It does not establish an earthquake machine, destructive testing, or causal responsibility for an earthquake.",
+  "files": [
+    {
+      "topic_row": 87,
+      "topic_folder": "087_Tesla_s_earthquake_machine_claims",
+      "file": "USPTO_Tesla_0514169.pdf",
+      "path": "03_Nikola_Tesla_suppressed_inventions_and_advanced_technology/087_Tesla_s_earthquake_machine_claims/USPTO_Tesla_0514169.pdf",
+      "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/0514169",
+      "portal": "USPTO",
+      "kind": "official patent PDF",
+      "record": "US patent number 514,169; official USPTO image publication endpoint",
+      "expected_bytes": null,
+      "actual_bytes": 423777,
+      "sha256": "2a9ddb605ba7500657dc7975aed5d87d0f3c7953daaa7ae6d797a206f2c38fe8",
+      "signature": "PDF (25 50 44 46 2D 31 2E 32)",
+      "expected_size_match": true,
+      "signature_ok": true,
+      "status": "downloaded-and-validated",
+      "started_utc": "2026-12-07T05:08:26.2249099Z",
+      "content_type": "application/pdf",
+      "notes": "Patent record retained as documented mechanical/oscillator evidence; it does not establish an earthquake machine, destructive test, or 1908 earthquake causation.",
+      "http_status": 200,
+      "final_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/0514169",
+      "server_content_length": "423777"
+    }
+  ]
+}
