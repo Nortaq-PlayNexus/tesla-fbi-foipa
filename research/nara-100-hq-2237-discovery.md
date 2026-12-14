@@ -1,4 +1,4 @@
-# Bounded note: NARA-style FBI HQ file 100-2237 discovery
+# Bounded note: NARA-linked FBI HQ file 100-2237 discovery
 
 Source: `sources/discoveries/2026-12-14/internet-archive/6282555-100-hq-2237/`
 (third-party Internet Archive upload; see the scope record in `provenance/`).
@@ -23,21 +23,39 @@ authoritative.
   25%, and 98 pages below. The highest page score was about 89%. This is a
   heuristic, not proof that any page is an exact duplicate.
 
+## Official NARA resolution
+
+- The official NARA proxy record for NAID `6282555` identifies the series
+  *Classification 100 (Domestic Security) Headquarters Case Files*, created by
+  the FBI, with inclusive dates 1939–1997.
+- An exact-title search resolves two Tesla file units: NAID `16562366`,
+  `HQ [Washington DC] -100-2237 [Classification-Domestic Security] [Nikola
+  Tesla]`, and NAID `16562367`, the corresponding `(EBF 8)` file unit.
+- Their official digital-object URLs return the same bytes as the two
+  preserved Internet Archive PDFs. The NARA copies, catalogue responses, fetch
+  receipts, and comparison hashes are preserved in
+  [`../provenance/nara-6282555-100-hq-2237-verification.md`](../provenance/nara-6282555-100-hq-2237-verification.md).
+
+This resolves the former catalogue-linkage uncertainty. It does not convert
+the Internet Archive upload into an official upload: the NARA and Internet
+Archive URLs remain distinct provenance paths, even where their bytes are
+identical.
+
 ## Not established
 
-- That NAID 6282555 is this record series. The NARA catalog route returned only
-  the JavaScript application shell.
-- That the upload is an official NARA or FBI copy. It is a community upload.
+- The pre-digitization custody chain or the authenticity of every statement in
+  the scans. The NARA record establishes catalogue identity and digital-object
+  availability, not the truth of allegations.
+- That the machine OCR is accurate. The scanned PDF page remains authoritative.
 - Any conclusion about suppression, possession, or recovery of Tesla’s
   inventions. The file is largely inquiry and correspondence material, and its
   OCR is noisy.
 
 ## Next checks
 
-1. Open NAID 6282555 in the National Archives Catalog UI (or query its API from
-   a direct client) and record the official title, series, and file-unit data.
-2. Compare the candidate’s unique pages against the release page by page with
-   rendered images, not OCR alone.
-3. Inspect the post-1980 records (the OCR mentions 1981, 1983, 1987, 1991,
-   1995) to see whether they add official correspondence absent from the
-   release.
+1. Compare the candidate’s pages against the release page by page with
+   rendered images, not OCR alone; the byte identity is established, but
+   page-set overlap and ordering remain a separate research question.
+2. Inspect the post-1980 records (the OCR mentions 1981, 1983, 1987, 1991,
+   1995) against the official NARA scan and the release to determine whether
+   any correspondence is absent from the three-part release.

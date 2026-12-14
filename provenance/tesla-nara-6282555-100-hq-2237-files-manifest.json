@@ -1,0 +1,154 @@
+{
+  "generated_utc": "2026-12-15",
+  "repository": "https://github.com/Nortaq-PlayNexus/tesla-fbi-foipa",
+  "repository_path": "D:\\THE JUICE\\tesla-fbi-foipa",
+  "scope_role": "Official NARA source and catalogue supplement for the 2026-12-14 Internet Archive discovery batch.",
+  "catalogue_landing_page": "https://catalog.archives.gov/id/6282555",
+  "file_count": 7,
+  "total_bytes": 9804910,
+  "lfs_file_count": 2,
+  "regular_file_count": 5,
+  "files": [
+    {
+      "destination": "sources/discoveries/2026-12-14/nara/6282555-100-hq-2237/6282555_100-HQ-2237.PDF",
+      "origin_url": "https://catalog.archives.gov/medialz/dc-metro/rg-065/6282555/6282555_100-HQ-2237.PDF",
+      "fetch_receipt": "receipt_dbe3f3c46f55456b98a01c609d330905",
+      "retrieved_at": "2026-12-14T15:41:56+00:00",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "archival_cache_path": "C:\\Users\\PlayNexus\\AI-MEMORY\\archival-cache\\de065fb3d90b51f3de45a9b2ec73a7a076b2a51502fc272b80c31cfc0a97cdae.pdf",
+      "storage": "lfs",
+      "evidence_status": "official_record",
+      "record_role": "Official NARA digital object for NAID 16562366; preserved under the object filename returned by the file-unit record.",
+      "size": 9582807,
+      "sha256": "de065fb3d90b51f3de45a9b2ec73a7a076b2a51502fc272b80c31cfc0a97cdae"
+    },
+    {
+      "destination": "sources/discoveries/2026-12-14/nara/6282555-100-hq-2237/6282555_100-HQ-2237_%20EBF_Serial8.PDF",
+      "origin_url": "https://catalog.archives.gov/medialz/dc-metro/rg-065/6282555/6282555_100-HQ-2237_%20EBF_Serial8.PDF",
+      "fetch_receipt": "receipt_4fcfc182099346e9a0795a8bb832f997",
+      "retrieved_at": "2026-12-14T15:41:58+00:00",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "archival_cache_path": "C:\\Users\\PlayNexus\\AI-MEMORY\\archival-cache\\c6893410027c92324fd0e1c48e4f149aa69f2811e7d0aecc8c7004df982ec254.pdf",
+      "storage": "lfs",
+      "evidence_status": "official_record",
+      "record_role": "Official NARA digital object for NAID 16562367; preserved under the object filename returned by the file-unit record.",
+      "size": 125508,
+      "sha256": "c6893410027c92324fd0e1c48e4f149aa69f2811e7d0aecc8c7004df982ec254"
+    },
+    {
+      "destination": "provenance/nara-6282555-100-hq-2237-records/series-record.json",
+      "origin_url": "https://catalog.archives.gov/proxy/v3/records/search?naId_is=6282555&allowLegacyOrgNames=true&includeExtractedText=true&includeOtherExtractedText=true",
+      "fetch_receipt": "receipt_61299bd458cf4326b04bbab8c84627ad",
+      "retrieved_at": "2026-12-14T15:41:17+00:00",
+      "http_status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "archival_cache_path": "C:\\Users\\PlayNexus\\AI-MEMORY\\archival-cache\\bcc4bc2b8b75696a96042e0f091d28028a84732cbe5f8f110d74791937d18f33.json",
+      "storage": "regular",
+      "evidence_status": "official_record",
+      "record_role": "Byte-for-byte copy of the archival-source cache envelope for official NARA series NAID 6282555.",
+      "size": 8411,
+      "sha256": "bcc4bc2b8b75696a96042e0f091d28028a84732cbe5f8f110d74791937d18f33"
+    },
+    {
+      "destination": "provenance/nara-6282555-100-hq-2237-records/descendant-search.json",
+      "origin_url": "https://catalog.archives.gov/proxy/records/search?q=record.ancestors.naId%3A6282555&availableOnline=true&digitalObjectCount=true",
+      "fetch_receipt": "receipt_649e1c6037674768b70cd383d6611cf5",
+      "retrieved_at": "2026-12-14T15:41:20+00:00",
+      "http_status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "archival_cache_path": "C:\\Users\\PlayNexus\\AI-MEMORY\\archival-cache\\18745fc139da87b56db5f6e48ef73f83bd2cb77b7293d2b2aff6a1be5f797e65.json",
+      "storage": "regular",
+      "evidence_status": "official_record",
+      "record_role": "Byte-for-byte copy of the archival-source cache envelope for the bounded descendant search under NAID 6282555.",
+      "size": 64762,
+      "sha256": "18745fc139da87b56db5f6e48ef73f83bd2cb77b7293d2b2aff6a1be5f797e65"
+    },
+    {
+      "destination": "provenance/nara-6282555-100-hq-2237-records/title-search-100-2237.json",
+      "origin_url": "https://catalog.archives.gov/proxy/records/search?q=record.title%3A100-2237&availableOnline=true&digitalObjectCount=true",
+      "fetch_receipt": "receipt_f8490d3f3ab141eeb6aad31dedb49bbb",
+      "retrieved_at": "2026-12-14T15:41:32+00:00",
+      "http_status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "archival_cache_path": "C:\\Users\\PlayNexus\\AI-MEMORY\\archival-cache\\fa963a9adf913636c068f2bbccf057c70418f7546b449505541ea44f3c79f39d.json",
+      "storage": "regular",
+      "evidence_status": "official_record",
+      "record_role": "Byte-for-byte copy of the archival-source cache envelope for the exact-title search resolving both Tesla file units.",
+      "size": 13917,
+      "sha256": "fa963a9adf913636c068f2bbccf057c70418f7546b449505541ea44f3c79f39d"
+    },
+    {
+      "destination": "provenance/nara-6282555-100-hq-2237-records/file-unit-16562366.json",
+      "origin_url": "https://catalog.archives.gov/proxy/v3/records/search?naId_is=16562366&allowLegacyOrgNames=true&includeExtractedText=true&includeOtherExtractedText=true",
+      "fetch_receipt": "receipt_cb4d17ff96d145dba41464bc37a007ec",
+      "retrieved_at": "2026-12-14T15:41:54+00:00",
+      "http_status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "archival_cache_path": "C:\\Users\\PlayNexus\\AI-MEMORY\\archival-cache\\d836c6c479825c95d530de4544ecf3a1bf8016c4e202f352dea21a3d08f0c44b.json",
+      "storage": "regular",
+      "evidence_status": "official_record",
+      "record_role": "Byte-for-byte copy of the archival-source cache envelope for NARA file unit NAID 16562366.",
+      "size": 4733,
+      "sha256": "d836c6c479825c95d530de4544ecf3a1bf8016c4e202f352dea21a3d08f0c44b"
+    },
+    {
+      "destination": "provenance/nara-6282555-100-hq-2237-records/file-unit-16562367.json",
+      "origin_url": "https://catalog.archives.gov/proxy/v3/records/search?naId_is=16562367&allowLegacyOrgNames=true&includeExtractedText=true&includeOtherExtractedText=true",
+      "fetch_receipt": "receipt_e1f40a00ea3f4e67946e675068d3e627",
+      "retrieved_at": "2026-12-14T15:41:55+00:00",
+      "http_status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "archival_cache_path": "C:\\Users\\PlayNexus\\AI-MEMORY\\archival-cache\\41516f6bc09e1c105a2b6705c5b03f7c13b08cf45a5a0cda712e3f9f26cf0242.json",
+      "storage": "regular",
+      "evidence_status": "official_record",
+      "record_role": "Byte-for-byte copy of the archival-source cache envelope for NARA file unit NAID 16562367.",
+      "size": 4772,
+      "sha256": "41516f6bc09e1c105a2b6705c5b03f7c13b08cf45a5a0cda712e3f9f26cf0242"
+    }
+  ],
+  "catalogue_resolution": {
+    "series_naid": 6282555,
+    "series_title": "Classification 100 (Domestic Security) Headquarters Case Files",
+    "series_creator": "Department of Justice. Federal Bureau of Investigation. (07/01/1935 - )",
+    "series_dates": "1939-1997",
+    "file_units": [
+      {
+        "naid": 16562366,
+        "title": "HQ [Washington DC] -100-2237 [Classification-Domestic Security] [Nikola Tesla]",
+        "digital_object_id": 177392008,
+        "digital_object_filename": "6282555_100-HQ-2237.PDF",
+        "ancestor_series_naid": 6282555
+      },
+      {
+        "naid": 16562367,
+        "title": "HQ [Washington DC] -100-2237 (EBF 8) [Classification-Domestic Security] [Nikola Tesla]",
+        "digital_object_id": 177392009,
+        "digital_object_filename": "6282555_100-HQ-2237_%20EBF_Serial8.PDF",
+        "ancestor_series_naid": 6282555
+      }
+    ]
+  },
+  "byte_comparison": [
+    {
+      "nara_path": "sources/discoveries/2026-12-14/nara/6282555-100-hq-2237/6282555_100-HQ-2237.PDF",
+      "internet_archive_path": "sources/discoveries/2026-12-14/internet-archive/6282555-100-hq-2237/6282555_100-HQ-2237.pdf",
+      "same_size": true,
+      "same_sha256": true,
+      "relation": "Byte-for-byte identical; source URLs and filenames remain distinct."
+    },
+    {
+      "nara_path": "sources/discoveries/2026-12-14/nara/6282555-100-hq-2237/6282555_100-HQ-2237_%20EBF_Serial8.PDF",
+      "internet_archive_path": "sources/discoveries/2026-12-14/internet-archive/6282555-100-hq-2237/6282555_100-HQ-2237_ EBF_Serial8.pdf",
+      "same_size": true,
+      "same_sha256": true,
+      "relation": "Byte-for-byte identical; source URLs and filenames remain distinct."
+    }
+  ],
+  "notes": [
+    "The catalogue response files are archival-source cache envelopes containing the official response body, HTTP status, and headers; their receipt hashes and local hashes are identical.",
+    "The NARA file-unit metadata reports objectFileSize as 1234 for both PDFs; the actual HTTP response sizes and SHA-256 values above are the authoritative byte verification.",
+    "Catalogue records establish record identity and digital-object relationships. They do not establish the truth of allegations contained in the scans."
+  ]
+}

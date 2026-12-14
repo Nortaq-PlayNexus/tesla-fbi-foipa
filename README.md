@@ -38,11 +38,14 @@ The acquisition directory itself is not a dependency for reading this
 repository.
 
 A later discovery batch (2026-12-14) preserves a third-party Internet Archive
-upload of a NARA-style digitized FBI Headquarters file, `100-2237`, together
-with its exact item metadata and clearly separated machine-OCR derivatives.
-The uploader’s NARA linkage is not independently verified: the public
-catalogue route returned only its JavaScript shell. Its scope and limits are
-recorded in
+upload of an FBI Headquarters file, `100-2237`, together with its exact item
+metadata and clearly separated machine-OCR derivatives. Official NARA proxy
+records now identify the source series as NAID `6282555` and the two matching
+file units as NAIDs `16562366` and `16562367`. The official NARA digital-object
+copies and catalogue responses are preserved separately, without collapsing the
+NARA and Internet Archive source locations. See
+[`provenance/nara-6282555-100-hq-2237-verification.md`](provenance/nara-6282555-100-hq-2237-verification.md)
+and the original batch scope record
 [`provenance/tesla-discovery-2026-12-14-6282555-100-hq-2237-scope.md`](provenance/tesla-discovery-2026-12-14-6282555-100-hq-2237-scope.md).
 
 The OCR is machine-generated and unverified. A transcript line is a locator,

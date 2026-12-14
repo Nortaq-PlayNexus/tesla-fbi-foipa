@@ -8,7 +8,17 @@ total. The FBI Vault captures identify the same three part names. The local
 PDFs are documented as validated Internet Archive reproductions because the
 acquisition log records a 403 from the direct FBI route.
 
-## 2. The central 1943 record concerns custody and examination
+## 2. The NARA catalogue now resolves the discovery batch
+
+The separate 2026-12-14 discovery is not only a NARA-style community upload.
+Official NARA records identify series NAID `6282555`, *Classification 100
+(Domestic Security) Headquarters Case Files*, and Tesla file units NAIDs
+`16562366` and `16562367`. The direct NARA digital-object responses are
+byte-for-byte identical to the two preserved Internet Archive PDFs. The NARA
+and Internet Archive paths remain separate provenance locations; the NARA
+catalogue records do not prove the truth of allegations in the scans.
+
+## 3. The central 1943 record concerns custody and examination
 
 The most direct evidence is not a proof of an extraordinary invention. It is
 an administrative record: the New York teletype reports Alien Property Control
@@ -26,7 +36,7 @@ the FBI confiscated the papers.
 **Primary locators:** Part 01 PDF pp. 5, 11, 16–17, 178–180, 200–201;
 transcript lines 277–323, 596–663, 752–833, 9879–10004, and 11248–11345.
 
-## 3. The microfilm record is substantial but unresolved
+## 4. The microfilm record is substantial but unresolved
 
 Potts and King recalled photographs and equipment during the January 26–27
 review. The report says the equipment description would tend to show a
@@ -42,7 +52,7 @@ identify a reel, operator, recipient, page count, agency, or later repository.
 They are not a verified copy inventory and should not be collapsed into the
 claim that the FBI microfilmed all Tesla papers.
 
-## 4. The Bergstresser/Fitzgerald material is reported, then tested
+## 5. The Bergstresser/Fitzgerald material is reported, then tested
 
 The 1945 report attributes substantial claims to Ralph Bergstresser and
 describes Fitzgerald, Spanel, and Tesla-related military or technical work.
@@ -55,7 +65,7 @@ filed allegation cannot be promoted to a finding.
 **Locators:** Part 03 (Final) PDF pp. 45–48 and 54–60; transcript lines
 2482–2727 and 2997–3355.
 
-## 5. Later responses preserve uncertainty
+## 6. Later responses preserve uncertainty
 
 The 1979–1983-era records say, in different forms, that Alien Property—not
 the FBI—impounded or handled the effects, and that later FBI files did not
@@ -63,7 +73,7 @@ establish their current whereabouts or condition. One note records a possible
 February 1943 transfer to Sava Kosanovic. The release does not reconcile these
 statements into a complete chain.
 
-## 6. The 1957 newsletter is secondary context
+## 7. The 1957 newsletter is secondary context
 
 The newsletter's flying-saucer and interplanetary claims are source-reported
 material in a file, and later pages show that the FBI circulated a copy for
