@@ -9,6 +9,8 @@ tmp/
 *.tif
 *.tiff
 *.webp
+# Preserved NARA/Internet Archive discovery source images are not renders.
+!sources/discoveries/**/*.jpg
 .DS_Store
 Thumbs.db
 __pycache__/

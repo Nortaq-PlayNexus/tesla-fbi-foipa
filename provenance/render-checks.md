@@ -19,6 +19,7 @@ Checks recorded for this repository:
 | Part 03 (Final) | 3–4 | 1957 Interplanetary Sessions Newsletter |
 | Part 03 (Final) | 51–53 | Kosanovich microfilm request and 1950 storage follow-up |
 | Part 03 (Final) | 45–48, 54–60 | Bergstresser/Fitzgerald report and the later Rath/Hennrich follow-up |
+| NARA `100-2237` candidate | 143–155, 168–174 | Rendered reconciliation of 1979–1983 correspondence and attached book pages against Part 01 pp. 120–138; see [`nara-100-hq-2237-render-reconciliation.md`](nara-100-hq-2237-render-reconciliation.md) |
 
 The notes use short quotations only where the visible render supports the
 wording. OCR-only readings remain labelled as such or are paraphrased.

@@ -1,0 +1,44 @@
+{
+  "generated_utc": "2026-12-15",
+  "method": "Direct HTTPS GET with Python requests; no credentials or cookies",
+  "landing_page": {
+    "requested_url": "https://watch.weta.org/video/american-experience-tesla-and-wireless-charging/",
+    "final_url": "https://watch.weta.org/video/american-experience-tesla-and-wireless-charging/",
+    "retrieved_at": "2026-12-14T16:58:50+00:00",
+    "http_status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "content_length_header": null,
+    "bytes": 653895,
+    "sha256": "71a997dd6e6f766e32ef5346f185b0295ad3b8bb8accb7368467deab55e014e",
+    "repository_path": "provenance/official-sources-2026-12-15-records/pbs-weta-american-experience-tesla-and-wireless-charging.html",
+    "receipt_basis": "The saved response was written during the same staging operation as the video. The response headers were not separately serialized."
+  },
+  "video_delivery": {
+    "landing_page_declared_profile": "mp4-2500k-16x9",
+    "requested_url": "https://urs.pbs.org/redirect/02d53b1e84ef4363a9c0de1f9dc54da9/",
+    "final_url": "https://ga.video.cdn.pbs.org/p/-/sid/a8f4151144134df1a7d6f700efad1390/videos/american-experience/090ffe2c-fe25-408e-838f-876a28eededb/265287/hd-1080p-mezzanine-16x9/dae4ebfe_ax_d_tesla_retroreport_youtube_packaged-16x9-mp4-2500k.mp4",
+    "retrieved_at": "2026-12-14T16:58:50.329605+00:00",
+    "http_status": 200,
+    "content_type": "video/mp4",
+    "content_length_header": "46784980",
+    "etag": "\"2b1f47769aab1471359a7e3057a1da1c\"",
+    "last_modified": "Mon, 17 Oct 2016 18:50:11 GMT",
+    "bytes": 46784980,
+    "sha256": "a4f16c44fe6a5924bdf513a592bd0e23a74ce2ef9e916a834b7559eabb873790",
+    "repository_path": "sources/discoveries/2026-12-15/pbs-weta/dae4ebfe_ax_d_tesla_retroreport_youtube_packaged-16x9-mp4-2500k.mp4"
+  },
+  "landing_metadata": {
+    "title": "American Experience | Nikola Tesla and Wireless Charging | WETA",
+    "description": "Nikola Tesla pioneered Wireless power 100 years ago.",
+    "canonical_url": "https://www.pbs.org/video/american-experience-tesla-and-wireless-charging/",
+    "og_url": "https://watch.weta.org/video/american-experience-tesla-and-wireless-charging/",
+    "source_page_provider": "WETA / PBS",
+    "closed_captions_declared": [],
+    "transcripts_declared": []
+  },
+  "notes": [
+    "The PBS redirect is a delivery mechanism, not a stable archival identifier. Its CDN session identifier may change on later requests; the requested redirect, observed final URL, saved bytes, and hashes are all retained.",
+    "This is an institutional broadcaster source and editorial video, not an FBI or NARA primary record. Its description is preserved as source metadata and is not treated as proof of the historical claim.",
+    "The NARA archival-source adapter does not allow PBS/WETA hosts, so this receipt is a locally generated direct-HTTP record rather than an archival-source-tool receipt."
+  ]
+}

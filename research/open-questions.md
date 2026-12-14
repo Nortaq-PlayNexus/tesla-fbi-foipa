@@ -36,12 +36,16 @@ These are research leads, not claims that the missing material exists.
    extracts are zero bytes in the acquisition. A future researcher may seek
    independent copies, but none should be silently substituted into this
    repository.
-10. **NARA file 100-2237 linkage — catalogue portion resolved.** Official
-    NARA responses identify series NAID `6282555` and Tesla file units
-    `16562366` (`100-2237`) and `16562367` (`100-2237 (EBF 8)`). The official
-    digital-object bytes hash exactly to the preserved Internet Archive PDFs.
-    The records, receipts, and duplicate NARA source paths are documented in
-    [`../provenance/nara-6282555-100-hq-2237-verification.md`](../provenance/nara-6282555-100-hq-2237-verification.md).
-    Still open: compare page ordering and any candidate pages against the
-    three-part release using rendered images, and inspect the post-1980
-    correspondence without treating OCR as authoritative.
+10. **NARA file 100-2237 linkage — catalogue and rendered comparison resolved.**
+    Official
+     NARA responses identify series NAID `6282555` and Tesla file units
+     `16562366` (`100-2237`) and `16562367` (`100-2237 (EBF 8)`). The official
+     digital-object bytes hash exactly to the preserved Internet Archive PDFs.
+     The records, receipts, and duplicate NARA source paths are documented in
+     [`../provenance/nara-6282555-100-hq-2237-verification.md`](../provenance/nara-6282555-100-hq-2237-verification.md).
+     Rendered comparison reconciles the inspected post-1979 candidate pages
+     with Part 01 pp. 120–138: no post-1980 correspondence in that range is
+     absent from the release, but the candidate has duplicate variants,
+     inserted material, and a different page order. The full comparison note
+     is [`../provenance/nara-100-hq-2237-render-reconciliation.md`](../provenance/nara-100-hq-2237-render-reconciliation.md).
+     OCR remains a locator only, and the scan remains authoritative.

@@ -51,11 +51,21 @@ identical.
   inventions. The file is largely inquiry and correspondence material, and its
   OCR is noisy.
 
-## Next checks
+## Rendered reconciliation and post-1980 check
 
-1. Compare the candidate’s pages against the release page by page with
-   rendered images, not OCR alone; the byte identity is established, but
-   page-set overlap and ordering remain a separate research question.
-2. Inspect the post-1980 records (the OCR mentions 1981, 1983, 1987, 1991,
-   1995) against the official NARA scan and the release to determine whether
-   any correspondence is absent from the three-part release.
+The candidate's post-1979 correspondence was rendered and compared with the
+release. Candidate pages 143–155 and 168–172 map to Part 01 pp. 120–136,
+including the 1979 response, the 1980 FOIA-preprocessing memorandum, the
+1981 Department of Defense/FBI correspondence, the July/August 1981 exchange,
+and the August 1983 Cincinnati teletype. Candidate pages 173–174 map to Part
+01 pp. 137–138 and are attached book-promotion/excerpt pages. Candidate page
+150 contains the release's p. 128 note but appears before candidate pages
+151–152, which correspond to release pp. 126–127; the source sequence and
+release sequence therefore differ. Candidate pages 144 and 147 are duplicate
+scan/layout variants of the material represented at release p. 121.
+
+No post-1980 correspondence in this inspected range was found to be absent
+from the release. The 1987, 1991, and 1995 markings are processing or
+declassification/mail-room stamps on older records, not newly authored
+correspondence. The complete rendered comparison record, including its
+limitations, is [`../provenance/nara-100-hq-2237-render-reconciliation.md`](../provenance/nara-100-hq-2237-render-reconciliation.md).

@@ -19,6 +19,8 @@ the 1957 flying-saucer newsletter into the main subject.
   document pages and transcript lines.
 - [`research/findings.md`](research/findings.md) — bounded findings and
   evidence distinctions.
+- [`research/official-sources-2026-12-15.md`](research/official-sources-2026-12-15.md)
+  — the latest NARA/PBS discovery note and evidence boundaries.
 - [`research/open-questions.md`](research/open-questions.md) — unresolved
   archival leads.
 - [`foipa/`](foipa/) — a record ledger plus clearly labelled, unsent
@@ -52,6 +54,15 @@ The OCR is machine-generated and unverified. A transcript line is a locator,
 not a substitute for the scanned page. Any quotation used in research must be
 checked against a render of the cited PDF page. Renders are deliberately not
 committed; [`METHOD.md`](METHOD.md) gives the reproducible render/OCR command.
+
+A second bounded official-source batch (2026-12-15) preserves NARA FDR file
+unit NAID `2786427`, NARA still-picture items NAIDs `219777062` and `219777063`,
+and an institutional PBS/WETA Tesla video. Their source bytes, catalogue
+responses, and direct-HTTP receipt are kept separate under
+[`sources/discoveries/2026-12-15/`](sources/discoveries/2026-12-15/) and
+[`provenance/official-sources-2026-12-15-records/`](provenance/official-sources-2026-12-15-records/).
+The batch is context material; it does not alter the repository's evidence
+boundaries or establish the truth of claims about Tesla.
 
 ## Evidence language
 
