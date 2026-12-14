@@ -34,3 +34,7 @@ sources/research/**/*.webp filter=lfs diff=lfs merge=lfs -text
 sources/research/**/*.zip filter=lfs diff=lfs merge=lfs -text
 sources/research/**/*.tgz filter=lfs diff=lfs merge=lfs -text
 sources/research/**/*.md -text
+# Follow-up Tesla artifact copies: preserve source bytes and store media in Git LFS.
+sources/follow-up/**/*.pdf filter=lfs diff=lfs merge=lfs -text
+sources/follow-up/**/*.png filter=lfs diff=lfs merge=lfs -text
+sources/follow-up/**/*.tgz filter=lfs diff=lfs merge=lfs -text
