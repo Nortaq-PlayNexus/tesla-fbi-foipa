@@ -25,6 +25,8 @@ the 1957 flying-saucer newsletter into the main subject.
   FOIPA-request drafts for follow-up work.
 - [`provenance/`](provenance/) — acquisition, source, and discrepancy notes.
 - [`logs/`](logs/) — preserved acquisition logs and source metadata.
+- [`sources/discoveries/`](sources/discoveries/) — separately sourced discovery
+  batches with their own provenance manifests.
 
 ## Source and preservation boundary
 
@@ -34,6 +36,14 @@ from `logs/hashes.txt`; the three release URLs and the acquisition sequence
 are recorded in [`provenance/acquisition.md`](provenance/acquisition.md).
 The acquisition directory itself is not a dependency for reading this
 repository.
+
+A later discovery batch (2026-12-14) preserves a third-party Internet Archive
+upload of a NARA-style digitized FBI Headquarters file, `100-2237`, together
+with its exact item metadata and clearly separated machine-OCR derivatives.
+The uploader’s NARA linkage is not independently verified: the public
+catalogue route returned only its JavaScript shell. Its scope and limits are
+recorded in
+[`provenance/tesla-discovery-2026-12-14-6282555-100-hq-2237-scope.md`](provenance/tesla-discovery-2026-12-14-6282555-100-hq-2237-scope.md).
 
 The OCR is machine-generated and unverified. A transcript line is a locator,
 not a substitute for the scanned page. Any quotation used in research must be

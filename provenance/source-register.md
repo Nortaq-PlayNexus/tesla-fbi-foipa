@@ -14,6 +14,10 @@ This register separates retained source material from derived research aids.
 | `transcripts/pp55-59.txt` | `~/tesla/text/pp55-59.txt` | Byte-for-byte copy | Focused machine OCR; unverified |
 | `transcripts/ia-FBI-Tesla1_djvu.txt` | `~/tesla/text/ia-FBI-Tesla1_djvu.txt` | Byte-for-byte copy | Separate Internet Archive/DoD extract; not part of the three PDFs |
 | `logs/*` | `~/tesla/logs/*` | Preserved copies of acquisition logs and captures | Provenance and discovery records; not all are source documents |
+| `sources/discoveries/2026-12-14/internet-archive/6282555-100-hq-2237/6282555_100-HQ-2237.pdf` | Internet Archive item `6282555-100-hq-2237` (third-party upload) | Byte-for-byte copy; Git LFS | 174-page NARA-style FBI HQ scan (`NW 48747`, DocId `32990902`); NARA linkage unverified |
+| `sources/discoveries/2026-12-14/internet-archive/6282555-100-hq-2237/6282555_100-HQ-2237_ EBF_Serial8.pdf` | Same Internet Archive item | Byte-for-byte copy; Git LFS | 2-page serial-8 scan; content duplicates release material but source location is distinct |
+| `sources/discoveries/2026-12-14/internet-archive/6282555-100-hq-2237/item-metadata.json` | Internet Archive metadata endpoint | Exact response copy | Catalogue metadata; untrusted as to content claims |
+| `sources/discoveries/2026-12-14/internet-archive/6282555-100-hq-2237/derived/ocr/*` | Internet Archive OCR and local OCR | Machine-generated text | Derived, unverified locators; never a substitute for the PDF page |
 | `key-documents/*`, `research/*`, `foipa/*` | This repository | Authored research aids | Interpretive/curatorial; always subordinate to the cited PDF render |
 
 The release PDFs are the authority for page content. The transcripts provide

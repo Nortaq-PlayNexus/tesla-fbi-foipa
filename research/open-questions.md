@@ -36,3 +36,9 @@ These are research leads, not claims that the missing material exists.
    extracts are zero bytes in the acquisition. A future researcher may seek
    independent copies, but none should be silently substituted into this
    repository.
+10. **NARA file 100-2237 linkage.** Verify NAID 6282555 in the National
+    Archives Catalog and reconcile the 174-page `NW 48747` HQ-file scan with
+    the three-part release. The discovery batch is described in
+    [`../research/nara-100-hq-2237-discovery.md`](../research/nara-100-hq-2237-discovery.md);
+    the catalogue API returned only its application shell, so the NAID link
+    remains unverified.
