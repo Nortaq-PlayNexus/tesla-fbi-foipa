@@ -23,10 +23,14 @@ the 1957 flying-saucer newsletter into the main subject.
   — the latest NARA/PBS discovery note and evidence boundaries.
 - [`research/alien-property-nara-search-2026-12-15.md`](research/alien-property-nara-search-2026-12-15.md)
   — the bounded RG 131 / Alien Property catalogue search and unresolved leads.
+- [`research/alien-property-index-search-2026-12-16.md`](research/alien-property-index-search-2026-12-16.md)
+  — the follow-up paper/card index routes and bounded zero-hit searches.
 - [`research/open-questions.md`](research/open-questions.md) — unresolved
   archival leads.
 - [`foipa/`](foipa/) — a record ledger plus clearly labelled, unsent
-  FOIPA-request drafts for follow-up work.
+  follow-up request drafts.
+- [`foipa/nara-textual-reference-request-2026-12-16.md`](foipa/nara-textual-reference-request-2026-12-16.md)
+  — an unsent NARA Textual Reference request draft.
 - [`provenance/`](provenance/) — acquisition, source, and discrepancy notes.
 - [`logs/`](logs/) — preserved acquisition logs and source metadata.
 - [`sources/discoveries/`](sources/discoveries/) — separately sourced discovery

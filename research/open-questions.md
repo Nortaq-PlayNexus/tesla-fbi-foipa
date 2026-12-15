@@ -54,8 +54,20 @@ These are research leads, not claims that the missing material exists.
     RG 131 series NAID `6587590` (*Correspondence, Memoranda and Reports*)
     has 102 paper-only catalogue file units, including `[FBI Investigations]`
     (`6957685`), `[Miscellaneous] 1943-1957` (`6957690`), `Microfilmed
-    Records` (`6957598`), and miscellaneous vault-file leads. Exact searches
-    for `65-12290`, `65-47953`, Tesla, and Sava Kosanovich did not identify a
+    Records` (`6957598`), and miscellaneous vault-file leads. The follow-up
+    index pass found paper/card routes through NAIDs `6948639`, `7348096`,
+    `7348097`, `7434473`, `7538140`, `7535782`, `7570223`, and `7570231`;
+    the likely alphabetical ranges are `6948639` Container 70, `7434473`
+    Container 178, and `7538140` Container 104. Exact searches for
+    `65-12290`, `65-47953`, Tesla, and Sava Kosanovich did not identify a
     separate Alien Property digital object. The bounded results and limits are
     recorded in
-    [`alien-property-nara-search-2026-12-15.md`](alien-property-nara-search-2026-12-15.md).
+    [`alien-property-nara-search-2026-12-15.md`](alien-property-nara-search-2026-12-15.md)
+    and
+    [`alien-property-index-search-2026-12-16.md`](alien-property-index-search-2026-12-16.md).
+
+12. **Targeted NARA reference request — unsent.** Use the preserved catalogue
+    routes and in-file references to ask NARA Textual Reference for finding-aid
+    numbers, access restrictions, and reproduction options. The draft is
+    [`../foipa/nara-textual-reference-request-2026-12-16.md`](../foipa/nara-textual-reference-request-2026-12-16.md);
+    it is not evidence of submission or agency response.

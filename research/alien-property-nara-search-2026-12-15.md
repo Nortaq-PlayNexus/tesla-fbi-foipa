@@ -91,4 +91,10 @@ derivatives were created or added from them.
   examination, `65-12290`, `65-47953`, cover-letter, Trump-report, exhibit,
   and disposition language as search terms. A request should ask NARA to
   confirm the finding-aid/file location and access route rather than assume
-  that a matching document exists.
+  that a matching document exists. The follow-up index-card pass refined that
+  route to RG 131 NAID `6948639` Container 70, NAID `7434473` Container 178,
+  NAID `7538140` Container 104, and the `017` Estates and Trusts cards in
+  NAID `7570231`; see
+  [`alien-property-index-search-2026-12-16.md`](alien-property-index-search-2026-12-16.md)
+  and the unsent draft
+  [`../foipa/nara-textual-reference-request-2026-12-16.md`](../foipa/nara-textual-reference-request-2026-12-16.md).
