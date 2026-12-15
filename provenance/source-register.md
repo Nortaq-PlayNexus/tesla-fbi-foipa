@@ -30,6 +30,8 @@ This register separates retained source material from derived research aids.
 | `provenance/official-sources-2026-12-15-records/pbs-weta-american-experience-tesla-and-wireless-charging.html` | WETA/PBS landing page | Exact saved response copy | Institutional source metadata and MP4 redirect; not a primary historical record |
 | `provenance/official-sources-2026-12-15-records/pbs-weta-fetch-receipt.json` | Generated from the direct PBS/WETA HTTP staging response | Provenance receipt | Response URLs, status, headers where captured, local byte/hash measurements, and media inspection metadata |
 | `provenance/tesla-official-sources-2026-12-15-files-manifest.json` | Generated from catalogue receipts and local rehashes | Derived verification manifest | Distinct NARA/PBS source locations, receipts, catalogue records, storage modes, sizes, and hashes |
+| `provenance/alien-property-search-2026-12-15-records/*` | Official NARA proxy catalogue/search responses fetched during the bounded Alien Property lead search | Exact response copies; regular files | Catalogue and search provenance only; no scanned document pages or digital objects were identified |
+| `provenance/alien-property-search-2026-12-15-manifest.json` | Generated from the bounded NARA Alien Property search receipts and local rehashes | Derived search manifest | Query URLs, receipt IDs, response hashes, catalogue roles, and evidence boundaries |
 | `key-documents/*`, `research/*`, `foipa/*` | This repository | Authored research aids | Interpretive/curatorial; always subordinate to the cited PDF render |
 
 The release PDFs are the authority for page content. The transcripts provide

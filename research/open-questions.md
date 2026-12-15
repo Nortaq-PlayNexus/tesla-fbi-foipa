@@ -49,3 +49,13 @@ These are research leads, not claims that the missing material exists.
      inserted material, and a different page order. The full comparison note
      is [`../provenance/nara-100-hq-2237-render-reconciliation.md`](../provenance/nara-100-hq-2237-render-reconciliation.md).
      OCR remains a locator only, and the scan remains authoritative.
+
+11. **NARA Alien Property catalogue path — bounded lead, not resolved.**
+    RG 131 series NAID `6587590` (*Correspondence, Memoranda and Reports*)
+    has 102 paper-only catalogue file units, including `[FBI Investigations]`
+    (`6957685`), `[Miscellaneous] 1943-1957` (`6957690`), `Microfilmed
+    Records` (`6957598`), and miscellaneous vault-file leads. Exact searches
+    for `65-12290`, `65-47953`, Tesla, and Sava Kosanovich did not identify a
+    separate Alien Property digital object. The bounded results and limits are
+    recorded in
+    [`alien-property-nara-search-2026-12-15.md`](alien-property-nara-search-2026-12-15.md).

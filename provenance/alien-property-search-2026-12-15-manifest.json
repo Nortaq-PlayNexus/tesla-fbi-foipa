@@ -1,0 +1,560 @@
+{
+  "generated_utc": "2026-12-15",
+  "repository": "https://github.com/Nortaq-PlayNexus/tesla-fbi-foipa",
+  "repository_path": "D:\\THE JUICE\\tesla-fbi-foipa",
+  "scope_role": "Bounded official NARA catalogue/search response batch for the Alien Property Custodian and Sava Kosanovich leads in the Tesla FBI release. No scanned Alien Property document or new digital object was identified.",
+  "file_count": 25,
+  "total_bytes": 5908592,
+  "lfs_file_count": 0,
+  "regular_file_count": 25,
+  "files": [
+    {
+      "destination": "provenance/alien-property-search-2026-12-15-records/nara-460-record.json",
+      "origin_url": "https://catalog.archives.gov/proxy/v3/records/search?naId_is=460&allowLegacyOrgNames=true&includeExtractedText=true&includeOtherExtractedText=true",
+      "final_url": "https://catalog.archives.gov/proxy/v3/records/search?naId_is=460&allowLegacyOrgNames=true&includeExtractedText=true&includeOtherExtractedText=true",
+      "fetch_receipt": "receipt_7f83a6afe6d54294b2d2661c4945d3b3",
+      "retrieved_at": "2026-12-15T06:11:58+00:00",
+      "http_status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "archival_cache_path": "C:\\Users\\PlayNexus\\AI-MEMORY\\archival-cache\\c8f7dac4873976d5c440ebde4cba15b79a1062e3c57ec59105e249650ced5263.json",
+      "storage": "regular",
+      "evidence_status": "catalogue_record",
+      "record_role": "Exact NARA proxy catalogue response envelope for RG 131 / NAID 460.",
+      "size": 3707,
+      "sha256": "c8f7dac4873976d5c440ebde4cba15b79a1062e3c57ec59105e249650ced5263"
+    },
+    {
+      "destination": "provenance/alien-property-search-2026-12-15-records/nara-6587590-record.json",
+      "origin_url": "https://catalog.archives.gov/proxy/v3/records/search?naId_is=6587590&allowLegacyOrgNames=true&includeExtractedText=true&includeOtherExtractedText=true",
+      "final_url": "https://catalog.archives.gov/proxy/v3/records/search?naId_is=6587590&allowLegacyOrgNames=true&includeExtractedText=true&includeOtherExtractedText=true",
+      "fetch_receipt": "receipt_0d07fe730be343acae092e2d48196d4e",
+      "retrieved_at": "2026-12-15T06:11:59+00:00",
+      "http_status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "archival_cache_path": "C:\\Users\\PlayNexus\\AI-MEMORY\\archival-cache\\73adc02a806342d4ba3f3ab89a65d7ee1162f04dbc53005506cd058beac07caa.json",
+      "storage": "regular",
+      "evidence_status": "catalogue_record",
+      "record_role": "Exact NARA proxy catalogue response for correspondence series NAID 6587590.",
+      "size": 8869,
+      "sha256": "73adc02a806342d4ba3f3ab89a65d7ee1162f04dbc53005506cd058beac07caa"
+    },
+    {
+      "destination": "provenance/alien-property-search-2026-12-15-records/nara-7329938-record.json",
+      "origin_url": "https://catalog.archives.gov/proxy/v3/records/search?naId_is=7329938&allowLegacyOrgNames=true&includeExtractedText=true&includeOtherExtractedText=true",
+      "final_url": "https://catalog.archives.gov/proxy/v3/records/search?naId_is=7329938&allowLegacyOrgNames=true&includeExtractedText=true&includeOtherExtractedText=true",
+      "fetch_receipt": "receipt_2d3e12b144424ba9b9c37242cb12128e",
+      "retrieved_at": "2026-12-15T06:12:00+00:00",
+      "http_status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "archival_cache_path": "C:\\Users\\PlayNexus\\AI-MEMORY\\archival-cache\\0f7b61f0aae1c0fecee06ebb26c11f108651f28415ec5d6dab161e4427453c49.json",
+      "storage": "regular",
+      "evidence_status": "catalogue_record",
+      "record_role": "Exact NARA proxy catalogue response for vesting-order series NAID 7329938.",
+      "size": 21475,
+      "sha256": "0f7b61f0aae1c0fecee06ebb26c11f108651f28415ec5d6dab161e4427453c49"
+    },
+    {
+      "destination": "provenance/alien-property-search-2026-12-15-records/nara-7431189-record.json",
+      "origin_url": "https://catalog.archives.gov/proxy/v3/records/search?naId_is=7431189&allowLegacyOrgNames=true&includeExtractedText=true&includeOtherExtractedText=true",
+      "final_url": "https://catalog.archives.gov/proxy/v3/records/search?naId_is=7431189&allowLegacyOrgNames=true&includeExtractedText=true&includeOtherExtractedText=true",
+      "fetch_receipt": "receipt_2d05253ccc0c4608961ec112dc1aeb38",
+      "retrieved_at": "2026-12-15T06:12:01+00:00",
+      "http_status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "archival_cache_path": "C:\\Users\\PlayNexus\\AI-MEMORY\\archival-cache\\a1f3a37da30a78c7a5966e5b33753b72b731260f5cd5bb24cff6d3c375747166.json",
+      "storage": "regular",
+      "evidence_status": "catalogue_record",
+      "record_role": "Exact NARA proxy catalogue response for orders series NAID 7431189.",
+      "size": 19843,
+      "sha256": "a1f3a37da30a78c7a5966e5b33753b72b731260f5cd5bb24cff6d3c375747166"
+    },
+    {
+      "destination": "provenance/alien-property-search-2026-12-15-records/nara-6587590-descendants-page-1.json",
+      "origin_url": "https://catalog.archives.gov/proxy/v3/records/search?q=%2A&ancestorNaId=6587590&limit=100",
+      "final_url": "https://catalog.archives.gov/proxy/v3/records/search?q=%2A&ancestorNaId=6587590&limit=100",
+      "fetch_receipt": "receipt_05a1c4722da54c788022dfe87a1cf593",
+      "retrieved_at": "2026-12-15T06:13:31+00:00",
+      "http_status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "archival_cache_path": "C:\\Users\\PlayNexus\\AI-MEMORY\\archival-cache\\237385b3f2cebaf4ac62686e900b7a8d0fe672d5704e1fe978b0643ca991bf88.json",
+      "storage": "regular",
+      "evidence_status": "unreviewed_search_record",
+      "record_role": "Exact NARA descendant listing response, page 1 of the 102-file-unit search beneath series NAID 6587590.",
+      "size": 236397,
+      "sha256": "237385b3f2cebaf4ac62686e900b7a8d0fe672d5704e1fe978b0643ca991bf88"
+    },
+    {
+      "destination": "provenance/alien-property-search-2026-12-15-records/nara-6587590-descendants-page-2.json",
+      "origin_url": "https://catalog.archives.gov/proxy/v3/records/search?q=%2A&ancestorNaId=6587590&limit=100&page=2",
+      "final_url": "https://catalog.archives.gov/proxy/v3/records/search?q=%2A&ancestorNaId=6587590&limit=100&page=2",
+      "fetch_receipt": "receipt_945d0c87fa04409587f91897e28af56c",
+      "retrieved_at": "2026-12-15T06:15:25+00:00",
+      "http_status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "archival_cache_path": "C:\\Users\\PlayNexus\\AI-MEMORY\\archival-cache\\f914fe3092b8a9f605e764be56c347c1bc0f8a7e3c60ee0901bb058ef71cf425.json",
+      "storage": "regular",
+      "evidence_status": "unreviewed_search_record",
+      "record_role": "Exact NARA descendant listing response, page 2 of the 102-file-unit search beneath series NAID 6587590.",
+      "size": 6096,
+      "sha256": "f914fe3092b8a9f605e764be56c347c1bc0f8a7e3c60ee0901bb058ef71cf425"
+    },
+    {
+      "destination": "provenance/alien-property-search-2026-12-15-records/nara-search-65-12290-quoted.json",
+      "origin_url": "https://catalog.archives.gov/proxy/records/search?q=%2265-12290%22&availableOnline=true&digitalObjectCount=true",
+      "final_url": "https://catalog.archives.gov/proxy/records/search?q=%2265-12290%22&availableOnline=true&digitalObjectCount=true",
+      "fetch_receipt": "receipt_ecfa3e6289d0461ca0f933fcdbf91600",
+      "retrieved_at": "2026-12-15T06:05:12+00:00",
+      "http_status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "archival_cache_path": null,
+      "storage": "regular",
+      "evidence_status": "unreviewed_search_record",
+      "record_role": "Exact NARA quoted-reference search response; six catalogue hits, preserved as discovery evidence rather than as proof of archival presence or absence.",
+      "size": 761734,
+      "sha256": "f7e438589e7af25e610ba99efa86fbb1f4fd5a6a548c89bd24be98f19dc005f9"
+    },
+    {
+      "destination": "provenance/alien-property-search-2026-12-15-records/nara-search-65-47953-quoted.json",
+      "origin_url": "https://catalog.archives.gov/proxy/records/search?q=%2265-47953%22&availableOnline=true&digitalObjectCount=true",
+      "final_url": "https://catalog.archives.gov/proxy/records/search?q=%2265-47953%22&availableOnline=true&digitalObjectCount=true",
+      "fetch_receipt": "receipt_3d1dbf80cbc948c18a61d9110ebc261a",
+      "retrieved_at": "2026-12-15T06:05:13+00:00",
+      "http_status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "archival_cache_path": null,
+      "storage": "regular",
+      "evidence_status": "unreviewed_search_record",
+      "record_role": "Exact NARA quoted-reference search response; two catalogue hits, preserved as discovery evidence rather than as proof of archival presence or absence.",
+      "size": 825813,
+      "sha256": "429f6bb89256ea7c4c3a1dc1eec64fb1aeb319be5a517bfed26f0da7dad5b8bb"
+    },
+    {
+      "destination": "provenance/alien-property-search-2026-12-15-records/nara-search-tesla-kosanovich-quoted.json",
+      "origin_url": "https://catalog.archives.gov/proxy/records/search?q=%22Tesla%22+%22Kosanovich%22&availableOnline=true&digitalObjectCount=true",
+      "final_url": "https://catalog.archives.gov/proxy/records/search?q=%22Tesla%22+%22Kosanovich%22&availableOnline=true&digitalObjectCount=true",
+      "fetch_receipt": "receipt_79334a044a3544a2986f2edbe4d6f50d",
+      "retrieved_at": "2026-12-15T06:06:10+00:00",
+      "http_status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "archival_cache_path": "C:\\Users\\PlayNexus\\AI-MEMORY\\archival-cache\\8b5237517f894f8af92aef686a799bb62a63883208a252cd6edaf9bf6b372b97.json",
+      "storage": "regular",
+      "evidence_status": "unreviewed_search_record",
+      "record_role": "Exact NARA quoted-name search response; one catalogue hit, the already-preserved Tesla FBI file unit.",
+      "size": 4679,
+      "sha256": "8b5237517f894f8af92aef686a799bb62a63883208a252cd6edaf9bf6b372b97"
+    },
+    {
+      "destination": "provenance/alien-property-search-2026-12-15-records/nara-search-sava-kosanovich-quoted.json",
+      "origin_url": "https://catalog.archives.gov/proxy/records/search?q=%22Sava+Kosanovich%22&availableOnline=true&digitalObjectCount=true",
+      "final_url": "https://catalog.archives.gov/proxy/records/search?q=%22Sava+Kosanovich%22&availableOnline=true&digitalObjectCount=true",
+      "fetch_receipt": "receipt_71bafde5ec6e4fbd87297b9e42e3838e",
+      "retrieved_at": "2026-12-15T06:05:15+00:00",
+      "http_status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "archival_cache_path": "C:\\Users\\PlayNexus\\AI-MEMORY\\archival-cache\\3d66ae9c89047c8ce6ce819c90407859e30b5ae7abbd9f571f64d5301d965f40.json",
+      "storage": "regular",
+      "evidence_status": "unreviewed_search_record",
+      "record_role": "Exact NARA quoted-name search response; 35 total hits with the saved response returning 20, retained as broad contextual discovery evidence.",
+      "size": 3984776,
+      "sha256": "3d66ae9c89047c8ce6ce819c90407859e30b5ae7abbd9f571f64d5301d965f40"
+    },
+    {
+      "destination": "provenance/alien-property-search-2026-12-15-records/nara-search-tesla-alien-property-zero.json",
+      "origin_url": "https://catalog.archives.gov/proxy/records/search?q=%22Tesla%22+%22Alien+Property%22&availableOnline=true&digitalObjectCount=true",
+      "final_url": "https://catalog.archives.gov/proxy/records/search?q=%22Tesla%22+%22Alien+Property%22&availableOnline=true&digitalObjectCount=true",
+      "fetch_receipt": "receipt_afc62574fdfc403e984f7f114458b81b",
+      "retrieved_at": "2026-12-15T06:06:08+00:00",
+      "http_status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "archival_cache_path": "C:\\Users\\PlayNexus\\AI-MEMORY\\archival-cache\\f3e040ee19f2202e28093f688cac279b28ace146f6b05cea2a3003399fb444e1.json",
+      "storage": "regular",
+      "evidence_status": "unreviewed_search_record",
+      "record_role": "Exact NARA zero-hit response for a quoted Tesla/Alien Property query; not evidence of archival absence.",
+      "size": 1163,
+      "sha256": "f3e040ee19f2202e28093f688cac279b28ace146f6b05cea2a3003399fb444e1"
+    },
+    {
+      "destination": "provenance/alien-property-search-2026-12-15-records/nara-search-tesla-alien-property-custodian-zero.json",
+      "origin_url": "https://catalog.archives.gov/proxy/records/search?q=%22Tesla%22+%22Alien+Property+Custodian%22&availableOnline=true&digitalObjectCount=true",
+      "final_url": "https://catalog.archives.gov/proxy/records/search?q=%22Tesla%22+%22Alien+Property+Custodian%22&availableOnline=true&digitalObjectCount=true",
+      "fetch_receipt": "receipt_e343678ffb834f2ca97d6d9fb0831542",
+      "retrieved_at": "2026-12-15T06:06:09+00:00",
+      "http_status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "archival_cache_path": "C:\\Users\\PlayNexus\\AI-MEMORY\\archival-cache\\fbe4074f4202956e8cd82a18e22104b07961cbc6c63bef610a850b38b86f44cf.json",
+      "storage": "regular",
+      "evidence_status": "unreviewed_search_record",
+      "record_role": "Exact NARA zero-hit response for a quoted Tesla/Alien Property Custodian query; not evidence of archival absence.",
+      "size": 1163,
+      "sha256": "fbe4074f4202956e8cd82a18e22104b07961cbc6c63bef610a850b38b86f44cf"
+    },
+    {
+      "destination": "provenance/alien-property-search-2026-12-15-records/nara-search-tesla-rg131-zero.json",
+      "origin_url": "https://catalog.archives.gov/proxy/v3/records/search?q=Tesla&recordGroupNumber=131&limit=50",
+      "final_url": "https://catalog.archives.gov/proxy/v3/records/search?q=Tesla&recordGroupNumber=131&limit=50",
+      "fetch_receipt": "receipt_8e895610b5064b76ace779eccc26aebb",
+      "retrieved_at": "2026-12-15T06:12:38+00:00",
+      "http_status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "archival_cache_path": "C:\\Users\\PlayNexus\\AI-MEMORY\\archival-cache\\190807a869081f521b23b46b84541bf99ed94b315a0a9d2c1e7f6a4a582a0fcd.json",
+      "storage": "regular",
+      "evidence_status": "unreviewed_search_record",
+      "record_role": "Exact NARA zero-hit response for Tesla within record group number 131; not evidence of archival absence.",
+      "size": 1130,
+      "sha256": "190807a869081f521b23b46b84541bf99ed94b315a0a9d2c1e7f6a4a582a0fcd"
+    },
+    {
+      "destination": "provenance/alien-property-search-2026-12-15-records/nara-search-kosanovich-rg131-zero.json",
+      "origin_url": "https://catalog.archives.gov/proxy/v3/records/search?q=Kosanovich&recordGroupNumber=131&limit=50",
+      "final_url": "https://catalog.archives.gov/proxy/v3/records/search?q=Kosanovich&recordGroupNumber=131&limit=50",
+      "fetch_receipt": "receipt_1b7c6d5ba0664d7ab73f128bbf03484e",
+      "retrieved_at": "2026-12-15T06:12:39+00:00",
+      "http_status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "archival_cache_path": "C:\\Users\\PlayNexus\\AI-MEMORY\\archival-cache\\46c97ec6fc5916b97eddfacdf69c8c9c7f9f9a04629f111a18eacf673c3feaea.json",
+      "storage": "regular",
+      "evidence_status": "unreviewed_search_record",
+      "record_role": "Exact NARA zero-hit response for Kosanovich within record group number 131; not evidence of archival absence.",
+      "size": 1130,
+      "sha256": "46c97ec6fc5916b97eddfacdf69c8c9c7f9f9a04629f111a18eacf673c3feaea"
+    },
+    {
+      "destination": "provenance/alien-property-search-2026-12-15-records/nara-search-tesla-correspondence-zero.json",
+      "origin_url": "https://catalog.archives.gov/proxy/v3/records/search?q=Tesla&ancestorNaId=6587590&limit=50",
+      "final_url": "https://catalog.archives.gov/proxy/v3/records/search?q=Tesla&ancestorNaId=6587590&limit=50",
+      "fetch_receipt": "receipt_87601286a6cf4fee9169f17689c43344",
+      "retrieved_at": "2026-12-15T06:12:32+00:00",
+      "http_status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "archival_cache_path": "C:\\Users\\PlayNexus\\AI-MEMORY\\archival-cache\\8add0b4a8309705d7af5eb0a794039dcf82e6aff6227b614a53f03eaf823f892.json",
+      "storage": "regular",
+      "evidence_status": "unreviewed_search_record",
+      "record_role": "Exact NARA zero-hit response for Tesla beneath correspondence series NAID 6587590; not evidence of archival absence.",
+      "size": 1130,
+      "sha256": "8add0b4a8309705d7af5eb0a794039dcf82e6aff6227b614a53f03eaf823f892"
+    },
+    {
+      "destination": "provenance/alien-property-search-2026-12-15-records/nara-search-kosanovich-correspondence-zero.json",
+      "origin_url": "https://catalog.archives.gov/proxy/v3/records/search?q=Kosanovich&ancestorNaId=6587590&limit=50",
+      "final_url": "https://catalog.archives.gov/proxy/v3/records/search?q=Kosanovich&ancestorNaId=6587590&limit=50",
+      "fetch_receipt": "receipt_1e0d1f5a71c44b4aaf277daca3632189",
+      "retrieved_at": "2026-12-15T06:12:33+00:00",
+      "http_status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "archival_cache_path": "C:\\Users\\PlayNexus\\AI-MEMORY\\archival-cache\\cfebf0e1754e3112320f6cce878f9d67e52ab746492bc2fe568da268fbe67964.json",
+      "storage": "regular",
+      "evidence_status": "unreviewed_search_record",
+      "record_role": "Exact NARA zero-hit response for Kosanovich beneath correspondence series NAID 6587590; not evidence of archival absence.",
+      "size": 1130,
+      "sha256": "cfebf0e1754e3112320f6cce878f9d67e52ab746492bc2fe568da268fbe67964"
+    },
+    {
+      "destination": "provenance/alien-property-search-2026-12-15-records/nara-search-tesla-vesting-orders-zero.json",
+      "origin_url": "https://catalog.archives.gov/proxy/v3/records/search?q=Tesla&ancestorNaId=7329938&limit=50",
+      "final_url": "https://catalog.archives.gov/proxy/v3/records/search?q=Tesla&ancestorNaId=7329938&limit=50",
+      "fetch_receipt": "receipt_15d36e074d404bc8ac5a8cfd631e3ffc",
+      "retrieved_at": "2026-12-15T06:12:36+00:00",
+      "http_status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "archival_cache_path": "C:\\Users\\PlayNexus\\AI-MEMORY\\archival-cache\\679148585739176fb4a3810ca63fc58afb1722dc1c9e14d129bc360984adfeb4.json",
+      "storage": "regular",
+      "evidence_status": "unreviewed_search_record",
+      "record_role": "Exact NARA zero-hit response for Tesla beneath vesting-order series NAID 7329938; not evidence of archival absence.",
+      "size": 1130,
+      "sha256": "679148585739176fb4a3810ca63fc58afb1722dc1c9e14d129bc360984adfeb4"
+    },
+    {
+      "destination": "provenance/alien-property-search-2026-12-15-records/nara-search-kosanovich-vesting-orders-zero.json",
+      "origin_url": "https://catalog.archives.gov/proxy/v3/records/search?q=Kosanovich&ancestorNaId=7329938&limit=50",
+      "final_url": "https://catalog.archives.gov/proxy/v3/records/search?q=Kosanovich&ancestorNaId=7329938&limit=50",
+      "fetch_receipt": "receipt_1893ed99428d4964bf325c033023ac28",
+      "retrieved_at": "2026-12-15T06:12:37+00:00",
+      "http_status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "archival_cache_path": "C:\\Users\\PlayNexus\\AI-MEMORY\\archival-cache\\35d92eafe54db0e85b64a4c3f140f3bc504894c5a7ff3a22515d1789c0c8e3b7.json",
+      "storage": "regular",
+      "evidence_status": "unreviewed_search_record",
+      "record_role": "Exact NARA zero-hit response for Kosanovich beneath vesting-order series NAID 7329938; not evidence of archival absence.",
+      "size": 1130,
+      "sha256": "35d92eafe54db0e85b64a4c3f140f3bc504894c5a7ff3a22515d1789c0c8e3b7"
+    },
+    {
+      "destination": "provenance/alien-property-search-2026-12-15-records/nara-6957595-record.json",
+      "origin_url": "https://catalog.archives.gov/proxy/v3/records/search?naId_is=6957595&includeExtractedText=true&includeOtherExtractedText=true",
+      "final_url": "https://catalog.archives.gov/proxy/v3/records/search?naId_is=6957595&includeExtractedText=true&includeOtherExtractedText=true",
+      "fetch_receipt": "receipt_6e9952ba7cb5485b87368c0ad174ae07",
+      "retrieved_at": "2026-12-15T06:14:08+00:00",
+      "http_status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "archival_cache_path": "C:\\Users\\PlayNexus\\AI-MEMORY\\archival-cache\\e62bc9dd6d91136a2c399783f3d460b15b83e1ac04f7a7bb73157f3ff903377d.json",
+      "storage": "regular",
+      "evidence_status": "catalogue_record",
+      "record_role": "Exact NARA catalogue response for candidate paper file-unit NAID 6957595.",
+      "size": 3721,
+      "sha256": "e62bc9dd6d91136a2c399783f3d460b15b83e1ac04f7a7bb73157f3ff903377d"
+    },
+    {
+      "destination": "provenance/alien-property-search-2026-12-15-records/nara-6957598-record.json",
+      "origin_url": "https://catalog.archives.gov/proxy/v3/records/search?naId_is=6957598&includeExtractedText=true&includeOtherExtractedText=true",
+      "final_url": "https://catalog.archives.gov/proxy/v3/records/search?naId_is=6957598&includeExtractedText=true&includeOtherExtractedText=true",
+      "fetch_receipt": "receipt_b5405d79a5f146f1865a816b5966e738",
+      "retrieved_at": "2026-12-15T06:14:04+00:00",
+      "http_status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "archival_cache_path": "C:\\Users\\PlayNexus\\AI-MEMORY\\archival-cache\\a1deece658f52585cee12c3a83f6be05a50517740650364bbf185825abb5c377.json",
+      "storage": "regular",
+      "evidence_status": "catalogue_record",
+      "record_role": "Exact NARA catalogue response for candidate paper file-unit NAID 6957598.",
+      "size": 3710,
+      "sha256": "a1deece658f52585cee12c3a83f6be05a50517740650364bbf185825abb5c377"
+    },
+    {
+      "destination": "provenance/alien-property-search-2026-12-15-records/nara-6957607-record.json",
+      "origin_url": "https://catalog.archives.gov/proxy/v3/records/search?naId_is=6957607&includeExtractedText=true&includeOtherExtractedText=true",
+      "final_url": "https://catalog.archives.gov/proxy/v3/records/search?naId_is=6957607&includeExtractedText=true&includeOtherExtractedText=true",
+      "fetch_receipt": "receipt_75ec77e7f121401bb2bcc1462c762c6e",
+      "retrieved_at": "2026-12-15T06:14:05+00:00",
+      "http_status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "archival_cache_path": "C:\\Users\\PlayNexus\\AI-MEMORY\\archival-cache\\35477c380598ef9975fa622e1f3a4d86b3fbb0aa19feb032a833f9cd0106a79a.json",
+      "storage": "regular",
+      "evidence_status": "catalogue_record",
+      "record_role": "Exact NARA catalogue response for candidate paper file-unit NAID 6957607.",
+      "size": 3725,
+      "sha256": "35477c380598ef9975fa622e1f3a4d86b3fbb0aa19feb032a833f9cd0106a79a"
+    },
+    {
+      "destination": "provenance/alien-property-search-2026-12-15-records/nara-6957608-record.json",
+      "origin_url": "https://catalog.archives.gov/proxy/v3/records/search?naId_is=6957608&includeExtractedText=true&includeOtherExtractedText=true",
+      "final_url": "https://catalog.archives.gov/proxy/v3/records/search?naId_is=6957608&includeExtractedText=true&includeOtherExtractedText=true",
+      "fetch_receipt": "receipt_a34226d6dfa04184b2de6c1354968b06",
+      "retrieved_at": "2026-12-15T06:14:06+00:00",
+      "http_status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "archival_cache_path": "C:\\Users\\PlayNexus\\AI-MEMORY\\archival-cache\\efb23371ac9485c813f4921034541710192bc0cd6b6b8777b25c05bfec5bfd2a.json",
+      "storage": "regular",
+      "evidence_status": "catalogue_record",
+      "record_role": "Exact NARA catalogue response for candidate paper file-unit NAID 6957608.",
+      "size": 3770,
+      "sha256": "efb23371ac9485c813f4921034541710192bc0cd6b6b8777b25c05bfec5bfd2a"
+    },
+    {
+      "destination": "provenance/alien-property-search-2026-12-15-records/nara-6957609-record.json",
+      "origin_url": "https://catalog.archives.gov/proxy/v3/records/search?naId_is=6957609&includeExtractedText=true&includeOtherExtractedText=true",
+      "final_url": "https://catalog.archives.gov/proxy/v3/records/search?naId_is=6957609&includeExtractedText=true&includeOtherExtractedText=true",
+      "fetch_receipt": "receipt_dd5820e6c8e94a6c9e4bda14ad54c107",
+      "retrieved_at": "2026-12-15T06:14:07+00:00",
+      "http_status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "archival_cache_path": "C:\\Users\\PlayNexus\\AI-MEMORY\\archival-cache\\19c8ae507ae2e3af85c9edd6c47c43233cfe766ddf9d69a66793b74bd15eed99.json",
+      "storage": "regular",
+      "evidence_status": "catalogue_record",
+      "record_role": "Exact NARA catalogue response for candidate paper file-unit NAID 6957609.",
+      "size": 3742,
+      "sha256": "19c8ae507ae2e3af85c9edd6c47c43233cfe766ddf9d69a66793b74bd15eed99"
+    },
+    {
+      "destination": "provenance/alien-property-search-2026-12-15-records/nara-6957685-record.json",
+      "origin_url": "https://catalog.archives.gov/proxy/v3/records/search?naId_is=6957685&includeExtractedText=true&includeOtherExtractedText=true",
+      "final_url": "https://catalog.archives.gov/proxy/v3/records/search?naId_is=6957685&includeExtractedText=true&includeOtherExtractedText=true",
+      "fetch_receipt": "receipt_92e234542beb4a05aa34d094d636b2e5",
+      "retrieved_at": "2026-12-15T06:14:03+00:00",
+      "http_status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "archival_cache_path": "C:\\Users\\PlayNexus\\AI-MEMORY\\archival-cache\\a338b4b710773601ed2566bc941fa43aee16d0b66b4c63455067986c5693b350.json",
+      "storage": "regular",
+      "evidence_status": "catalogue_record",
+      "record_role": "Exact NARA catalogue response for candidate paper file-unit NAID 6957685.",
+      "size": 3712,
+      "sha256": "a338b4b710773601ed2566bc941fa43aee16d0b66b4c63455067986c5693b350"
+    },
+    {
+      "destination": "provenance/alien-property-search-2026-12-15-records/nara-6957690-record.json",
+      "origin_url": "https://catalog.archives.gov/proxy/v3/records/search?naId_is=6957690&includeExtractedText=true&includeOtherExtractedText=true",
+      "final_url": "https://catalog.archives.gov/proxy/v3/records/search?naId_is=6957690&includeExtractedText=true&includeOtherExtractedText=true",
+      "fetch_receipt": "receipt_7fadb279425747799c584eaf6114925a",
+      "retrieved_at": "2026-12-15T06:14:02+00:00",
+      "http_status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "archival_cache_path": "C:\\Users\\PlayNexus\\AI-MEMORY\\archival-cache\\211933cfb5e0946d1b71a79cd72ee06474aee654a04bc28f718f4cd5470e319c.json",
+      "storage": "regular",
+      "evidence_status": "catalogue_record",
+      "record_role": "Exact NARA catalogue response for candidate paper file-unit NAID 6957690.",
+      "size": 3717,
+      "sha256": "211933cfb5e0946d1b71a79cd72ee06474aee654a04bc28f718f4cd5470e319c"
+    }
+  ],
+  "query_results": [
+    {
+      "query": "\"65-12290\"",
+      "response": "nara-search-65-12290-quoted.json",
+      "total": 6,
+      "returned": 6,
+      "direct_tesla_match": "NAID 16562366"
+    },
+    {
+      "query": "\"65-47953\"",
+      "response": "nara-search-65-47953-quoted.json",
+      "total": 2,
+      "returned": 2,
+      "direct_tesla_match": "NAID 16562366"
+    },
+    {
+      "query": "\"Tesla\" \"Kosanovich\"",
+      "response": "nara-search-tesla-kosanovich-quoted.json",
+      "total": 1,
+      "returned": 1,
+      "direct_tesla_match": "NAID 16562366"
+    },
+    {
+      "query": "\"Sava Kosanovich\"",
+      "response": "nara-search-sava-kosanovich-quoted.json",
+      "total": 35,
+      "returned": 20,
+      "direct_tesla_match": "NAID 16562366 among broad results; other hits are not adopted as Tesla evidence"
+    },
+    {
+      "query": "\"Tesla\" \"Alien Property\"",
+      "response": "nara-search-tesla-alien-property-zero.json",
+      "total": 0,
+      "returned": 0,
+      "interpretation": "Bounded zero-hit response; not evidence of archival absence"
+    },
+    {
+      "query": "\"Tesla\" \"Alien Property Custodian\"",
+      "response": "nara-search-tesla-alien-property-custodian-zero.json",
+      "total": 0,
+      "returned": 0,
+      "interpretation": "Bounded zero-hit response; not evidence of archival absence"
+    },
+    {
+      "query": "Tesla within recordGroupNumber=131",
+      "response": "nara-search-tesla-rg131-zero.json",
+      "total": 0,
+      "returned": 0,
+      "interpretation": "Bounded zero-hit response; not evidence of archival absence"
+    },
+    {
+      "query": "Kosanovich within recordGroupNumber=131",
+      "response": "nara-search-kosanovich-rg131-zero.json",
+      "total": 0,
+      "returned": 0,
+      "interpretation": "Bounded zero-hit response; not evidence of archival absence"
+    },
+    {
+      "query": "Tesla beneath ancestorNaId=6587590",
+      "response": "nara-search-tesla-correspondence-zero.json",
+      "total": 0,
+      "returned": 0,
+      "interpretation": "Bounded zero-hit response; not evidence of archival absence"
+    },
+    {
+      "query": "Kosanovich beneath ancestorNaId=6587590",
+      "response": "nara-search-kosanovich-correspondence-zero.json",
+      "total": 0,
+      "returned": 0,
+      "interpretation": "Bounded zero-hit response; not evidence of archival absence"
+    },
+    {
+      "query": "Tesla beneath ancestorNaId=7329938",
+      "response": "nara-search-tesla-vesting-orders-zero.json",
+      "total": 0,
+      "returned": 0,
+      "interpretation": "Bounded zero-hit response; not evidence of archival absence"
+    },
+    {
+      "query": "Kosanovich beneath ancestorNaId=7329938",
+      "response": "nara-search-kosanovich-vesting-orders-zero.json",
+      "total": 0,
+      "returned": 0,
+      "interpretation": "Bounded zero-hit response; not evidence of archival absence"
+    }
+  ],
+  "catalogue_resolution": {
+    "record_group": {
+      "naid": 460,
+      "title": "Records of the Office of Alien Property",
+      "dates": "1878-1966"
+    },
+    "series": [
+      {
+        "naid": 6587590,
+        "title": "Correspondence, Memoranda and Reports",
+        "dates": "1942-1963",
+        "descendant_total": 102,
+        "descendant_page_1": "nara-6587590-descendants-page-1.json",
+        "descendant_page_2": "nara-6587590-descendants-page-2.json",
+        "digital_objects_in_preserved_descendants": 0
+      },
+      {
+        "naid": 7329938,
+        "title": "Vesting Order Case Files",
+        "dates": "1942-1966",
+        "digital_objects_in_series_response": 0
+      },
+      {
+        "naid": 7431189,
+        "title": "Orders, Notices, and Related Records",
+        "dates": "1942-1973",
+        "digital_objects_in_series_response": 0
+      }
+    ],
+    "candidate_file_units": [
+      {
+        "naid": 6957685,
+        "title": "[FBI Investigations]",
+        "container": "10",
+        "record": "nara-6957685-record.json",
+        "catalogue_media": "Paper"
+      },
+      {
+        "naid": 6957690,
+        "title": "[Miscellaneous] 1943-1957",
+        "container": "11",
+        "record": "nara-6957690-record.json",
+        "catalogue_media": "Paper"
+      },
+      {
+        "naid": 6957598,
+        "title": "Microfilmed Records",
+        "container": "2",
+        "record": "nara-6957598-record.json",
+        "catalogue_media": "Paper"
+      },
+      {
+        "naid": 6957607,
+        "title": "Reports, Miscellaneous Vault Files",
+        "container": "3",
+        "record": "nara-6957607-record.json",
+        "catalogue_media": "Paper"
+      },
+      {
+        "naid": 6957608,
+        "title": "Memorandum re: Availability of Indispensable Records. Miscellaneous Vault Files",
+        "container": "3",
+        "record": "nara-6957608-record.json",
+        "catalogue_media": "Paper"
+      },
+      {
+        "naid": 6957609,
+        "title": "War Dept. Technical Manual: Microfilming of Records",
+        "container": "3",
+        "record": "nara-6957609-record.json",
+        "catalogue_media": "Paper"
+      },
+      {
+        "naid": 6957595,
+        "title": "F.B.I Investigations-Directors",
+        "container": "1",
+        "record": "nara-6957595-record.json",
+        "catalogue_media": "Paper"
+      }
+    ]
+  },
+  "notes": [
+    "The response envelopes retain the NARA body, HTTP status, headers, receipt identifiers, and SHA-256-linked archival cache references where supplied by the archival-source tool.",
+    "Catalogue records, search-result responses, and this derived manifest are distinct evidence roles; none is an inspected scan of the underlying paper holdings.",
+    "The NARA public catalogue and proxy search are bounded discovery tools. A zero-hit response does not establish that a paper-only record is absent, destroyed, or unprocessed.",
+    "The manifest itself is not included in file_count or total_bytes."
+  ]
+}

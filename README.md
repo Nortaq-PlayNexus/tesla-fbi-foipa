@@ -21,6 +21,8 @@ the 1957 flying-saucer newsletter into the main subject.
   evidence distinctions.
 - [`research/official-sources-2026-12-15.md`](research/official-sources-2026-12-15.md)
   — the latest NARA/PBS discovery note and evidence boundaries.
+- [`research/alien-property-nara-search-2026-12-15.md`](research/alien-property-nara-search-2026-12-15.md)
+  — the bounded RG 131 / Alien Property catalogue search and unresolved leads.
 - [`research/open-questions.md`](research/open-questions.md) — unresolved
   archival leads.
 - [`foipa/`](foipa/) — a record ledger plus clearly labelled, unsent
